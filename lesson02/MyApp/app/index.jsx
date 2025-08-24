@@ -12,6 +12,13 @@ const app = () => {
         style={styles.image}
       >
       <Text style={styles.title} >Coffee Shop</Text>
+
+      <Link href="/menu" style={ {marginHorizontal : 'auto'} } asChild>
+        <Pressable style={styles.button}>
+          <Text style={styles.buttonText}>Menu</Text>
+        </Pressable>
+      </Link>
+
       <Link href="/contact" style={ {marginHorizontal : 'auto'} } asChild>
         <Pressable style={styles.button}>
           <Text style={styles.buttonText}>Contact Us</Text>
@@ -26,7 +33,7 @@ const app = () => {
 export default app
 
 const styles = StyleSheet.create({
-  container: {  
+  container: {
     flex: 1,
     flexDirection: 'column',
   },
@@ -42,7 +49,7 @@ const styles = StyleSheet.create({
     fontSize: 42,
     fontWeight: 'bold',
     textAlign: 'center',
-    backgroundColor: 'rgba(0, 0, 0, 0.5)', 
+    backgroundColor: 'rgba(0,0,0,0.5)',
     marginBottom: 120,
   },
   link: {
@@ -51,21 +58,23 @@ const styles = StyleSheet.create({
     fontWeight: 'bold',
     textAlign: 'center',
     textDecorationLine: 'underline',
-    backgroundColor: 'rgba(0, 0, 0, 0.5)', 
-    padding: 4, 
-  },  
+    backgroundColor: 'rgba(0,0,0,0.5)',
+    padding: 4,
+  },
   button: {
     height: 60,
+    width: 150,
     borderRadius: 20,
     justifyContent: 'center',
-    backgroundColor: 'rgba(0, 0, 0, 0.75)',
+    backgroundColor: 'rgba(0,0,0,0.75)',
     padding: 6,
+    marginBottom: 50,
   },
   buttonText: {
     color: 'white',
-    fontSize: 16, 
+    fontSize: 16,
     fontWeight: 'bold',
     textAlign: 'center',
-    padding: 4, 
-  },  
-}); 
+    padding: 4,
+  }
+})
